@@ -21,6 +21,7 @@ public class CodeForces_339A {
         }
 
         System.out.println(res);
+        gb.close();
     }
 
     public static void bubbleSortAscending(int[]arr){
